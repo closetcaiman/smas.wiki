@@ -22,3 +22,22 @@ For instance: https://azgaar.github.io/Fantasy-Map-Generator/
 <img alt="image" src="https://github.com/user-attachments/assets/54451994-82e8-4047-8fdb-eb5153970600" />
 
 The individual agents may move on the pixels that aren't water. The agents have genes that distinguish them from others and may reproduce when in close proximity.
+
+From [The origin of species by means of mathematical modelling](https://hal.science/hal-01941452v1/document)
+
+> Emergence and evolution of biological species continue to attract attention
+from both the biological point of view and from the modelling point of view.
+Modern theory distinguishes three main mechanisms of speciation. Allopatric
+speciation implies the existence of geographic or genetic isolation where there
+is no gene exchange between different taxa; parapatric speciation admits partial exchange; and sympatric speciation occurs without geographic or genetic
+barriers [6], [11]. It is generally accepted that allopatric speciation is biologically realistic, though the mechanism which leads to the appearance of isolating barriers may sometimes be unclear [6] (Chapter 2). Sympatric speciation
+continues to instigate intensive discussions. 
+
+> Competition for resources and selection of the most successful in this competition are among the fundamental properties of biological systems. Once the
+elements of such a system begin to compete, they try to get as many resources
+as possible. For this purpose they consume resources not only at the spatial
+location, where they are located, but also in some areas around it. 
+
+We could model that
+
+Though the paper doesn't explicitly covers the allopatric speciation, but rather models Darwin's diagram.
