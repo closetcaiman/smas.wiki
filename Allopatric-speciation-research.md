@@ -15,9 +15,10 @@ From [wikipedia](https://en.wikipedia.org/wiki/Allopatric_speciation)
 <img width="960" height="382" alt="Allopatric_speciation_caused_by_topography svg" src="https://github.com/user-attachments/assets/f369aaea-45af-4c96-a8e5-ddc2469bc453" />
 
 
-This is interesting. Maybe we could have a terrain that is in part mountain-y and in part plain. Then we rise the water level so these two are split. We could generate some PNGs of islands with online tools and have them separated in time.
+Maybe we could have a terrain that is in part mountain-y and in part plain. Then we rise the water level so these two are split. We could generate some PNGs of islands with online tools and have them separated in time. 
 
 For instance: https://azgaar.github.io/Fantasy-Map-Generator/
 
 <img alt="image" src="https://github.com/user-attachments/assets/54451994-82e8-4047-8fdb-eb5153970600" />
 
+The individual agents may move on the pixels that aren't water. The agents have genes that distinguish them from others and may reproduce when in close proximity.
