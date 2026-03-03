@@ -55,3 +55,58 @@ https://www.pnas.org/doi/full/10.1073/pnas.2116948119
 > For this study, we developed a feature-informed GeoSSE model (FIG) that allows regional features, such as size or distance, to inform biogeographic rates of dispersal, extinction, and speciation. Rather than treating all possible event rates as freely estimated parameters, FIG, instead, models functional relationships between regional features and biogeographic rates, using 12 parameters regardless of how many regions are used. To illustrate the utility of FIG, we modeled a neotropical radiation of 379 lizard species (Anolis), whose conspicuous mainland–island distribution has been the subject of intense study ([19](https://www.pnas.org/doi/full/10.1073/pnas.2116948119#core-collateral-r19)–[22](https://www.pnas.org/doi/full/10.1073/pnas.2116948119#core-collateral-r22)). We tested whether, and how, four features (regional size, distance, insularity, and oceanic barrier presence) measured across nine biogeographic regions jointly shaped the processes of dispersal, extinction, within-region speciation, and between-region speciation for Anolis lizards. We found that, while region size and insularity had no detectable effect on Anolis biogeography, long distances, particularly over oceans, did. With these measurements in mind, and in light of an ongoing debate in the biogeographical literature ([16](https://www.pnas.org/doi/full/10.1073/pnas.2116948119#core-collateral-r16), [17](https://www.pnas.org/doi/full/10.1073/pnas.2116948119#core-collateral-r17)), we propose that founder event speciation may be modeled productively by using barriers and distance to align how dispersal and between-region speciation operate in space.
 
 I think this is too in-depth for our simple simulation
+
+https://home.agh.edu.pl/~drezew/papers/drezewski2011agent-based.pdf
+
+> Agent-based modeling and simulation becomes increasingly popular in social and biological
+sciences. It is due to the fact that agent-based models allow to elegant and explicitly represent
+entities, environment, and relations between them Gilbert (2008). Scientist can develop
+agent-based-model (agents, environment, and relations between them), directly observe
+interactions and emergent phenomena resulting from them, and experiment with the model.
+Agent-based approach also allows for very intuitive modeling—entities from the real world
+can be directly represented in the model. 
+
+> Agent is considered
+physical of virtual entity capable of acting within environment, capable of communicating
+with other agents, its activities are driven by individual goals, it possesses some resources, it
+may observe the environment (but only local part of it), it possesses only partial knowledge
+about the environment (or no knowledge about it at all), it has some abilities and may offer
+some services, and it may be able to reproduce Ferber (1999).
+
+>  Agent-based modeling and simulation is particularly suited for
+exploring biological, social, economic, and emergent phenomena. Agent-based systems
+with evolutionary mechanisms give us the possibility of constructing agent-based models
+with integrated mechanisms of biological evolution and social interactions. This approach
+can be especially suitable for modeling biological ecosystems and socio-economical systems.
+
+> Allopatric speciation can take place when sub-populations of original species become
+geographically separated. They live and evolve in different conditions (adapt to conditions of different environments), and eventually become reproductively isolated even after the
+disappearance of physical barriers. Reproductive isolation causes that natural selection works
+on each sub-population independently and there is no exchange of gene sequences what can
+lead to formation of new species. The separation of sub-populations can result not only from
+the existence of geographical barriers but also from different habits, preferences concerning
+particular part of the nest, low mobility of individuals, etc
+
+> 2.1 Bio-Social Multi-Agent System (BSMAS)
+The BSMAS in time t is described as 8-tuple: (details in the paper)
+
+> Multi-agent system with geographical barriers (aBSMAS) is the model of allopatric speciation.
+In allopatric speciation the eventual new species is born as a result of splitting the origin
+species into sub-populations, which are separated with some kind of physical (geographical)
+barrier. In the case of aBSMAS there exist environment composed of vertices which are
+connected with paths (see fig. 1). Agents can migrate between vertices but the cost of
+migration is very high and in fact such a migration takes place very rarely. Within each
+vertice agents compete for limited resources—there is no competition for resources between
+sub-populations located within different vertices. Agents reproduce when they have enough resource. Agent which is ready for reproduction
+tries to find another agent that can reproduce and that is located within the same
+vertice of the environment. Reproduction takes place with the use of recombination
+and mutation operators
+
+> The main goal of experiments was to investigate whether the speciation takes place in the
+case of all three simulation models: aBSMAS (allopatric speciation), fBSMAS (sub-populations
+isolation resulting from flock formation behavior), and sBSMAS (speciation resulting from the
+existence of sexual selection). Four multimodal fitness landscapes were used—Michalewicz,
+Rastrigin, Schwefel, and Waves. Presented results include illustration of species formation
+processes, as well as changes of the population size during speciation processes.
+
+We have basically all we need here, but let's diversify a bit & find something else on the topic.
