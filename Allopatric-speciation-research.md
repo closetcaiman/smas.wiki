@@ -110,3 +110,28 @@ Rastrigin, Schwefel, and Waves. Presented results include illustration of specie
 processes, as well as changes of the population size during speciation processes.
 
 We have basically all we need here, but let's diversify a bit & find something else on the topic.
+
+https://home.agh.edu.pl/~drezew/papers/drezewski2019agent-based-modeling.pdf
+
+> In this paper, the BSMAS approach is used to prepare
+simulation models of allopatric and parapatric speciation. The
+first one is caused by geographical barriers while the second
+one by flocking mechanism. As opposed to the previous
+work [14] the carried out simulation experiments will be aimed
+at verifying the impact of different speciation models on the
+course of speciation processes. The entropy-based indicators
+will be used to analyze the course of speciation and how it
+affects the diversity of the ecosystem
+
+> In the proposed aBSMAS model the geographical barriers
+are simulated by a very high cost of migration between nodes
+of the environment (see fig. 1). It causes that practically there
+are no such agents that can migrate because none of them
+has enough resources to do that. Migrations are theoretically
+possible but very rare. Thus sub-populations evolve separately,
+and gradually distinct species emerge.
+
+> In this section, the results of experiments with the proposed
+agent-based models of speciation are presented. During the
+experiments, Waves fitness landscape was used. The entropybased indicators were used to assess the ecosystem diversity.
+Waves fitness landscape is given by the following equation [26]:
