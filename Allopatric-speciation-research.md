@@ -135,3 +135,110 @@ and gradually distinct species emerge.
 agent-based models of speciation are presented. During the
 experiments, Waves fitness landscape was used. The entropybased indicators were used to assess the ecosystem diversity.
 Waves fitness landscape is given by the following equation [26]:
+
+https://www.researchgate.net/publication/335063089_Using_a_Genetic_Algorithm_to_Replicate_Allopatric_Speciation
+
+> We use a genetic algorithm that alters the agents in the
+environment as we allow a population of intermixing individuals
+to develop and become established. We then add a physical
+barrier that separates the individuals in the population and then
+remove the barrier after several generations to see if the initially
+single population becomes two reproductively isolated populations
+despite no longer being physically isolated. In this way we were
+able to replicate the initial stages of allopatric speciation. 
+
+> A system that makes use of the concept of niching for the
+evolution of agents is NeuroEvolution of Augmenting
+Topologies or NEAT [5]. NEAT is similar to our research
+because it uses evolutionary processes to learn agent controls,
+the learning is in real time, and there is a concept of speciation.
+NEAT uses a compatibility function to determine if two agents
+are part of the same species or not, similar to how in nature
+things that are more structurally different are usually different
+species. 
+
+> In addition to speciation we use a unique method of variable
+population sizes for GA’s. The Genetic Algorithm with
+Varying Population size (GAVaPS) implemented a way to have
+the population size vary by introducing aging in the agents [9].
+In GAVaPS, an individual will die when its age exceeds its
+lifetime value. The paper discusses different processes for
+which a lifetime value can be decided for an individual
+
+> The model we developed was designed to be as simple as
+possible, yet complex enough to create situations where
+speciation would occur. We use a grid environment where
+agents are capable of moving, eating, and interacting with each
+other. This grid can be of variable length and width depending
+on the test and application needs. In the research reported in this
+paper we used a 100 x 100 grid environment -- Figure 1 shows
+what this looks like before adding agents. The grid is made up
+of discrete blocks (spaces), which can be empty or have a seed
+and/or an agent within them. A seed is represented as a square
+while an agent is represented as a circle. During each time
+cycle, the agents all move one block as specified by their
+controller and food pops up in the grid
+
+> The grid is
+divided into 3 sections: the left third, middle third, and right
+third; where differing distribution probabilities for each seed
+type can be specified. For example, with a large seed
+distribution of 80/10/10 in the grid, a large seed would have an
+80% chance of occurring in the left third of the grid, a 10%
+chance of occurring in the middle third of the grid, and a 10%
+chance of occurring in the right third of the grid. Having the
+grid environment split up into different sections simulates
+different distinct overlapping environments
+
+> Each agent has two chromosomes. One of the chromosomes
+(details discussed in the next section), dictates what activity it
+will do given its surroundings. One of the possible actions of
+an agent is to mate with another agent in its adjacent vicinity. If
+this successfully occurs, another agent is produced and placed
+into the environment within three blocks from the parents. The
+second chromosome of each agent specifies what it is looking
+for in a partner in order to reproduce. It dictates the desired
+partner size, maximum color difference between partners, and
+desired age range in the partner (Figure 3, Tables 1, 2, and 3).
+
+> The actions of each agent are controlled by a rule based
+system, which is made up of a set of different rules (antecedent
+/ consequent) that control the actions of the agent. If the
+antecedent of the rule is true, then the rule fires and the action
+in the consequent is taken. If more than one rule has the
+potential to fire, some means of conflict resolution is needed. In
+our research, we use priority ordering (this is learned by the
+GA) so the highest priority rule with a true statement fires.
+
+J> The GA operates on two chromosomes (mating
+preferences and rule priorities), each made up of 0’s and 1’s.
+Selection in our system is determined by physical proximity
+(adjacent spaces) of the two individuals and they need to both
+agree to mate depending on the other’s size, color, and age. The
+idea of selection weighted by agent fitness does not fully apply
+here. Instead, any agent can attempt to reproduce, however the
+fitter agents should have a greater chance to reproduce because
+they will have more energy for reproduction and survive longer. 
+
+> Once the population
+was fully established, a physical barrier (wall) was put up in the
+middle of the grid, and thus in the middle of the population. At
+the same time the wall was put up, medium seeds were no longer
+being produced and large and small seeds began to be produced
+predominantly in the left and right third of the grid respectively.
+As expected from previous tests, half of the medium population
+migrated to the large seed section and evolved to a population of
+large agents
+
+> The agents from this test were tagged to see if they would
+reproduce with each other. If an agent of the large seed
+population successfully reproduced with an agent of the small
+seed population then the offspring was called a first degree
+hybrid. If the first degree hybrid mated with any other agent in
+the population then that offspring would be called a second
+degree hybrid. We reasoned that first degree hybrids could exist
+with distinct species
+
+
+
+
