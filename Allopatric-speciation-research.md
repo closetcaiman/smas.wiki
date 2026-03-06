@@ -242,3 +242,28 @@ with distinct species
 
 
 
+----
+
+### Key considerations
+
+1. Should the simulation environment be a graph of regions that hold multiple agents and have connections between other regions, or should it be a simple square grid with each one holding 1? more? agents and objects?
+    - with regions, reproduction is possible within one node, and with a grid, we could search neighbouring cells - the selection algorithm will be different
+    - with grid, we would need to come up with a agent that walks between cells (maybe a random work or sth else), for regions it's the matter of having a "migrate" action and choosing a random adjacent region
+    - the grid is probably simpler to generate and visualize; we could use the above map generator to generate a plausible grid with natural water barrier
+    -
+2. What should we include into the agent chromosome?
+    - energy required for action X - so agents could change the energy consumption depending on the environment - but it shouldn't be able to reduce it to 0!
+    - priorities - what action is preferable in what order: walk, eat, reproduce
+    - what resources does it prefer - grass, fruit, insects, etc
+    - 
+3. What attributes should the agent have?
+    - current energy - crucial
+    - age - it could impact the energy consumption and lead to death
+    - do we want to simulate males and females?
+    - 
+3. What attributes should the environment have (regions/cells)?
+    - temperature (too hot / too cold = more energy spent by agents)
+    - how quickly resources are replenished?
+    - the distribution of resources
+    - we could have a "height" attribute for region/cell that the above depend on
+    -
