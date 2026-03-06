@@ -210,7 +210,7 @@ potential to fire, some means of conflict resolution is needed. In
 our research, we use priority ordering (this is learned by the
 GA) so the highest priority rule with a true statement fires.
 
-J> The GA operates on two chromosomes (mating
+> The GA operates on two chromosomes (mating
 preferences and rule priorities), each made up of 0’s and 1’s.
 Selection in our system is determined by physical proximity
 (adjacent spaces) of the two individuals and they need to both
